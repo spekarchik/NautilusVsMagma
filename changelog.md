@@ -1,3 +1,9 @@
+## 📦 Version 1.0.3
+
+### ⚙️ Changed
+- **Copper and Iron Nautilus Armor** now grant immunity to magma damage by default.
+
+
 ## 📦 Version 1.0.2
 
 ### ⚙️ Updated
