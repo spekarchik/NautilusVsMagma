@@ -23,10 +23,10 @@ public class Config
         // Keep prior behavior: only netherite armor grants magma immunity by default.
         COPPER_NAUTILUS_ARMOR_PROTECTS_FROM_MAGMA = BUILDER
                 .comment("If true, Copper Nautilus Armor grants immunity to magma (hot floor) damage.")
-                .define("copper", false);
+                .define("copper", true);
         IRON_NAUTILUS_ARMOR_PROTECTS_FROM_MAGMA = BUILDER
                 .comment("If true, Iron Nautilus Armor grants immunity to magma (hot floor) damage.")
-                .define("iron", false);
+                .define("iron", true);
         GOLDEN_NAUTILUS_ARMOR_PROTECTS_FROM_MAGMA = BUILDER
                 .comment("If true, Golden Nautilus Armor grants immunity to magma (hot floor) damage.")
                 .define("golden", true);
