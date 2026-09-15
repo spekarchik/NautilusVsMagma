@@ -1,5 +1,7 @@
 ## 📦 Version 1.0.3
 
+- Now supports Minecraft 26.3
+
 ### ⚙️ Changed
 - **Copper and Iron Nautilus Armor** now grant immunity to magma damage by default.
 
